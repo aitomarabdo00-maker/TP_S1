@@ -1,0 +1,82 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Remerciements}{1}{}%
+\contentsline {chapter}{Résumé}{2}{}%
+\contentsline {chapter}{\numberline {1}Introduction générale}{6}{}%
+\contentsline {section}{\numberline {1.1}Contexte général}{6}{}%
+\contentsline {section}{\numberline {1.2}Présentation du module}{6}{}%
+\contentsline {section}{\numberline {1.3}Objectifs des travaux pratiques}{7}{}%
+\contentsline {section}{\numberline {1.4}Organisation du rapport}{7}{}%
+\contentsline {chapter}{\numberline {2}TP1 : DEVOIR 1 }{8}{}%
+\contentsline {section}{\numberline {2.1}Présentation du TP1}{8}{}%
+\contentsline {section}{\numberline {2.2}TP01}{8}{}%
+\contentsline {subsection}{\numberline {2.2.1}Exercice 1 — Affichage :}{8}{}%
+\contentsline {subsection}{\numberline {2.2.2}Exercice 2 — Variable :}{8}{}%
+\contentsline {subsection}{\numberline {2.2.3}Exercice 3 — Affectation:}{9}{}%
+\contentsline {subsection}{\numberline {2.2.4}Exercice 4 — Lecture d’un entier}{10}{}%
+\contentsline {subsection}{\numberline {2.2.5}Exercice 5 — Lecture d’une chaîne de caractères:}{10}{}%
+\contentsline {subsection}{\numberline {2.2.6}Exercice 6 — Informations personnelles:}{11}{}%
+\contentsline {subsection}{\numberline {2.2.7}Exercice 7 — Permutation de deux variables:}{11}{}%
+\contentsline {subsection}{\numberline {2.2.8}Exercice 8 — Opérations arithmétiques:}{12}{}%
+\contentsline {subsection}{\numberline {2.2.9}Exercice 9 — Conversion de distance :}{13}{}%
+\contentsline {subsection}{\numberline {2.2.10}Exercice 10 — Conversion de température:}{14}{}%
+\contentsline {subsection}{\numberline {2.2.11}Exercice 11 — Rectangle :}{14}{}%
+\contentsline {subsection}{\numberline {2.2.12}Exercice 12 — Calcul d’une moyenne:}{15}{}%
+\contentsline {subsection}{\numberline {2.2.13}Exercice 13 — Calcul du prix à payer:}{16}{}%
+\contentsline {subsection}{\numberline {2.2.14}Exercice 14 — Conversion de monnaie:}{17}{}%
+\contentsline {section}{\numberline {2.3}\textbf {TP02}}{18}{}%
+\contentsline {subsection}{\numberline {2.3.1}Exercice 1:}{18}{}%
+\contentsline {subsection}{\numberline {2.3.2}Exercice 2:}{18}{}%
+\contentsline {subsection}{\numberline {2.3.3}Exercice 3:}{19}{}%
+\contentsline {subsection}{\numberline {2.3.4}Exercice 4:}{20}{}%
+\contentsline {subsection}{\numberline {2.3.5}Exercice 5:}{20}{}%
+\contentsline {subsection}{\numberline {2.3.6}Exercice 6:}{21}{}%
+\contentsline {subsection}{\numberline {2.3.7}Exercice 7:}{22}{}%
+\contentsline {subsection}{\numberline {2.3.8}Exercice 8:}{22}{}%
+\contentsline {subsection}{\numberline {2.3.9}Exercice 9:}{23}{}%
+\contentsline {subsection}{\numberline {2.3.10}Exercice 10:}{24}{}%
+\contentsline {subsection}{\numberline {2.3.11}Exercice 11:}{24}{}%
+\contentsline {subsection}{\numberline {2.3.12}Exercice 12:}{25}{}%
+\contentsline {section}{\numberline {2.4}\textbf {TP03}}{26}{}%
+\contentsline {subsection}{\numberline {2.4.1}Exercice 1:}{26}{}%
+\contentsline {subsection}{\numberline {2.4.2}Exercice 2:}{27}{}%
+\contentsline {subsection}{\numberline {2.4.3}Exercice 3:}{28}{}%
+\contentsline {subsection}{\numberline {2.4.4}Exercice 4:}{28}{}%
+\contentsline {subsection}{\numberline {2.4.5}Exercice 5:}{29}{}%
+\contentsline {subsection}{\numberline {2.4.6}Exercice 6:}{30}{}%
+\contentsline {subsection}{\numberline {2.4.7}Exercice 7:}{31}{}%
+\contentsline {subsection}{\numberline {2.4.8}Exercice 8:}{31}{}%
+\contentsline {subsection}{\numberline {2.4.9}Exercice 9:}{32}{}%
+\contentsline {subsection}{\numberline {2.4.10}Exercice 10:}{33}{}%
+\contentsline {subsection}{\numberline {2.4.11}Exercice 11:}{34}{}%
+\contentsline {subsection}{\numberline {2.4.12}Exercice 13:}{35}{}%
+\contentsline {subsection}{\numberline {2.4.13}Exercice 14:}{35}{}%
+\contentsline {section}{\numberline {2.5}TD04}{36}{}%
+\contentsline {subsection}{\numberline {2.5.1}exercice 1:}{36}{}%
+\contentsline {subsection}{\numberline {2.5.2}exercice 2:}{38}{}%
+\contentsline {subsection}{\numberline {2.5.3}exercice 3:}{38}{}%
+\contentsline {subsection}{\numberline {2.5.4}exercice 4:}{39}{}%
+\contentsline {subsection}{\numberline {2.5.5}exercice 5:}{40}{}%
+\contentsline {section}{\numberline {2.6}TD05:}{43}{}%
+\contentsline {subsection}{\numberline {2.6.1} Les listes (Lists):}{43}{}%
+\contentsline {subsubsection}{exercice 1: Gestion des températures }{43}{}%
+\contentsline {subsubsection}{exercice 2:Gestion des mesures cardiaques }{44}{}%
+\contentsline {subsubsection}{Exercice 3 : Gestion des équipements biomédicaux}{45}{}%
+\contentsline {subsubsection}{Exercice 4 : Analyse de plusieurs mesures}{46}{}%
+\contentsline {subsection}{\numberline {2.6.2}Les tuples (Tuples): }{47}{}%
+\contentsline {subsubsection}{Exercice 1 :Informations d'un patient }{47}{}%
+\contentsline {subsubsection}{Exercice 2 : Décomposition des données}{48}{}%
+\contentsline {subsubsection}{Exercice 3 : Comparaison des mesures }{49}{}%
+\contentsline {subsection}{\numberline {2.6.3} Les ensembles (Sets): }{50}{}%
+\contentsline {subsubsection}{Exercice 1 : Patients suivis par deux services }{50}{}%
+\contentsline {subsubsection}{Exercice 2 : Détection des identifiants en double }{51}{}%
+\contentsline {subsubsection}{Exercice 3 : Comparaison des compétences techniques}{52}{}%
+\contentsline {subsection}{\numberline {2.6.4}Les dictionnaires (Dictionaries): }{53}{}%
+\contentsline {subsubsection}{Exercice 1 : Fiche d'un patient }{53}{}%
+\contentsline {subsubsection}{Exercice 2 : Gestion des équipements biomédicaux}{55}{}%
+\contentsline {subsubsection}{ Exercice 3 : Suivi des constantes vitales }{56}{}%
+\contentsline {subsubsection}{Exercice 4 : Gestion de plusieurs patients}{57}{}%
+\contentsline {subsection}{\numberline {2.6.5}Les chaînes de caractères (Strings): }{59}{}%
+\contentsline {subsubsection}{Exercice 1 : Nettoyage des données }{59}{}%
+\contentsline {subsubsection}{Exercice 2 : Analyse d'un compte rendu biomédical:}{60}{}%
+\contentsline {subsubsection}{Exercice 3 : Analyse d'un texte}{60}{}%
+\contentsline {chapter}{Conclusion générale}{62}{}%
