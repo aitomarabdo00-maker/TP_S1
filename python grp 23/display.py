@@ -1,5 +1,4 @@
 import data
-
 def search_installation(installation_id):
     if len(data.installations) == 0:
         print("La liste des installations est vide")
@@ -62,4 +61,3 @@ def display_top_technology():
     for t, nb in c.items():
         if nb == maxim:
             print(t, ":", nb, "installation(s)")
-#display.py : recherche, affichage et statistiques

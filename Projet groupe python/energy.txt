@@ -1,4 +1,0 @@
-﻿INST001,Laayoune,solar,500,850000,operational
-INST002,Tarfaya,wind,1200,3100000,operational
-INST003,Boujdour,solar,300,510000,maintenance
-INST004,Dakhla,wind,900,2400000,operational
